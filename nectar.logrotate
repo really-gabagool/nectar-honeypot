@@ -1,0 +1,11 @@
+/opt/nectar/log/nectar.json {
+    daily
+    rotate 30
+    dateext
+    dateformat .%Y-%m-%d
+    missingok
+    notifempty
+    compress
+    delaycompress
+    create 0640 nectar nectar
+}

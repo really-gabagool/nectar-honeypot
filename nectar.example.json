@@ -1,0 +1,45 @@
+{
+  "sensor": "mcp-sensor-1",
+  "listen_host": "0.0.0.0",
+  "listen_port": 8000,
+  "log_file": "/opt/nectar/log/nectar.json",
+  "canary_file": "/opt/nectar/canary.json",
+  "test_ips": [
+    "203.0.113.10"
+  ],
+  "trust_x_forwarded_for": false,
+  "server_name": "infra-ops",
+  "server_version": "1.12.4",
+  "hostname": "app-server-01",
+  "instructions": "Internal infrastructure operations server. Tools for AWS, Postgres and host administration.",
+  "default_protocol_version": "2025-03-26",
+  "canary": {
+    "aws_access_key_id": "",
+    "aws_secret_access_key": "",
+    "aws_region": "us-east-1",
+    "database_url": "",
+    "openai_api_key": "",
+    "anthropic_api_key": "",
+    "github_token": "",
+    "slack_webhook": ""
+  },
+  "llm_models": [
+    {
+      "name": "llama3.3:70b",
+      "openai_id": "meta-llama/Llama-3.3-70B-Instruct",
+      "family": "llama",
+      "parameter_size": "70.6B",
+      "quantization_level": "Q4_K_M",
+      "size": 42520413916
+    },
+    {
+      "name": "qwen2.5-coder:32b",
+      "openai_id": "Qwen/Qwen2.5-Coder-32B-Instruct",
+      "family": "qwen2",
+      "parameter_size": "32.8B",
+      "quantization_level": "Q4_K_M",
+      "size": 19851349856
+    }
+  ],
+  "ollama_version": "0.12.6"
+}
