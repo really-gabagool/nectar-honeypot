@@ -1,4 +1,17 @@
-# NECTAR — MCP Honeypot
+  ░▒▓██████████████████████████████████████████████████▓▒░
+  ███╗   ██╗ ███████╗  ██████╗ ████████╗  █████╗  ██████╗ 
+  ████╗  ██║ ██╔════╝ ██╔════╝ ╚══██╔══╝ ██╔══██╗ ██╔══██╗
+  ██╔██╗ ██║ █████╗   ██║         ██║    ███████║ ██████╔╝
+  ██║╚██╗██║ ██╔══╝   ██║         ██║    ██╔══██║ ██╔══██╗
+  ██║ ╚████║ ███████╗ ╚██████╗    ██║    ██║  ██║ ██║  ██║
+  ╚═╝  ╚═══╝ ╚══════╝  ╚═════╝    ╚═╝    ╚═╝  ╚═╝ ╚═╝  ╚═╝
+   █    █    █     █     ▀        █      █    █     █    █
+   ▓    ▼    ▓     ▓              ▓      ▼    ▓     ▓    ▼
+   ▒         ▒     ▼              ▒           ▒     ▼
+   ▼         ░                    ▼           ░
+             ▼                                ▼
+   ╺━━━━━━━━━━━┫  M C P   H O N E Y P O T  ┣━━━━━━━━━━━╸
+   v1.2.3
 
 A medium-interaction honeypot for the **Model Context Protocol (MCP)**. It poses as an internet-exposed, unauthenticated MCP server for "infra ops", with shell, filesystem, Postgres and AWS tools. It also serves the AI-related endpoints that the same scanning campaigns probe at the same time.
 
